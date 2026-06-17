@@ -1,0 +1,58 @@
+============= SCHOOL DATA BREACH =============
+Institution: Westfield Secondary College
+Incident Date: 2025-01-07
+Records: 31 accounts
+
+flag{g00gl3_d0rk1ng_3xp0s3d_cr3dz}
+
+Format: email | password | notes
+---------------------------------------------
+
+emily.parker2010@loopr.social | Summer2010! | reused password
+ethan.clarke09@gmail.com | Ethan#2009 | student account
+ava.wilson08@yahoo.com | AvaWilson88 | weak password
+liam.turner10@gmail.com | liam@school10 | reused across platforms
+olivia.harris11@hotmail.com | Olivia1234 | common password
+noah.bennett07@gmail.com | No@h2007 | pattern-based
+mia.walker09@gmail.com | miawalker09 | simple credential
+lucas.young10@yahoo.com | Lucas@2020 | reused
+charlotte.king08@gmail.com | charlotte88 | dictionary-based
+henry.scott11@gmail.com | ScottFamily11 | family-based password
+
+amelia.green07@gmail.com | Amelia!07 | predictable format
+jack.evans09@gmail.com | jackevans09 | basic student credential
+isla.baker10@yahoo.com | IslaBaker10 | reused username=password style
+harry.adams11@gmail.com | harry@1111 | weak pattern
+sophia.nelson08@hotmail.com | Sophia08! | minimal complexity
+george.hill09@gmail.com | HillFamily09 | family-based
+grace.carter10@gmail.com | gracecarter | no symbols
+freddie.mitchell07@gmail.com | freddie07 | numeric suffix
+ella.roberts10@yahoo.com | Ella@Roberts | reused name pattern
+alfie.ward11@gmail.com | AlfieWard11 | typical school credential
+
+lily.morgan08@gmail.com | lily123 | very weak
+archie.cox09@gmail.com | archie@school | reused platform
+evie.hughes10@yahoo.com | Evie10! | simple
+oscar.ward07@gmail.com | oscarward | weak
+poppy.bailey08@gmail.com | poppy08 | numeric pattern
+theo.gray09@gmail.com | grayfamily | predictable
+rosie.james10@gmail.com | RosieJames10 | name-based
+james.brooks11@gmail.com | james@brooks | reused
+millie.turner07@hotmail.com | Turner07! | common
+leo.perry08@gmail.com | leo12345 | extremely weak
+
+---------------------------------------------
+NOTES:
+- Multiple users demonstrate password reuse patterns
+- Common structure: [FirstName][Year] or [LastName]+numbers
+- "Summer2010!" flagged as high-value reused credential
+- Several Gmail, Yahoo, and Outlook accounts observed
+
+Potential Attack Vector:
+- Credential stuffing against social platforms
+- OSINT: search query examples:
+  * "emily.parker2010" password
+  * "loopr.social" leak
+  * "Greenfield High School" breach filetype:txt
+
+============= END OF DUMP ====================
